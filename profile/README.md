@@ -20,7 +20,8 @@ ShortAway is a platform that connects homeowners with trusted local concierges w
 
 The backend is built as a Docker image, stored in the **GitHub Container Registry (GHCR)** and run by **Dokploy**.
 
-<img width="1176" height="621" alt="image" src="https://github.com/user-attachments/assets/ee28b7f4-7042-47e6-b0f4-bdd41c41cc5f" />
+<img width="1046" height="572" alt="image" src="https://github.com/user-attachments/assets/aa72747e-29f5-4441-99b8-136ec66f4c1b" />
+
 
 
 1. **Merge to `main`** in [`short-away-backend`](https://github.com/shortawayspace/short-away-backend).
